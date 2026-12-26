@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary SEO Metadata -->
+  <title>CRATIA | Web Developer, EduPortal SaaS & Youth Coach in Mombasa, Kenya</title>
+  <meta name="title" content="CRATIA | Web Developer, EduPortal SaaS & Youth Coach in Mombasa, Kenya">
+  <meta name="description" content="CRATIA is a Full-Stack Web Developer, creator of EduPortal School Management System (KES 45/term), Practical ICT & Coding Instructor, Public Speaking Mentor, and Youth Basketball Coach in Mombasa, Kenya.">
+  <meta name="keywords" content="CRATIA Mombasa, EduPortal School Management System Kenya, School SaaS Kenya, Public Speaking Coach Mombasa, Kids Coding Classes Mombasa, Basketball Coach Mombasa, Web Developer Mombasa">
+  <meta name="author" content="CRATIA">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / WhatsApp / Facebook Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cratia.vercel.app/">
+  <meta property="og:title" content="CRATIA | Web Developer, EduPortal SaaS & Youth Coach in Mombasa">
+  <meta property="og:description" content="Empowering schools and youth in Mombasa. Explore EduPortal at KES 45/student, custom school websites, coding mentorship, and youth leadership training.">
+  <meta property="og:locale" content="en_KE">
+
+  <!-- Google Fonts: Plus Jakarta Sans (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Stylesheet Link (To be filled in Step 2) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JSON-LD SEO Structured Data (Person, SoftwareApplication, LocalBusiness) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://cratia.vercel.app/#cratia",
+        "name": "CRATIA",
+        "jobTitle": "Full-Stack Web Developer & Youth Mentor",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Mombasa",
+          "addressCountry": "KE"
+        },
+        "description": "Full-stack developer, creator of EduPortal, practical ICT instructor, public speaking and youth basketball coach based in Mombasa, Kenya."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://cratia.vercel.app/#eduportal",
+        "name": "EduPortal",
+        "operatingSystem": "Web-based",
+        "applicationCategory": "EducationalApplication",
+        "offers": {
+          "@type": "Offer",
+          "price": "45.00",
+          "priceCurrency": "KES",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "45.00",
+            "priceCurrency": "KES",
+            "unitText": "student/term"
+          }
+        },
+        "description": "All-in-one school management software for Kenyan schools handling digital report cards, assessments, fee receipts, and parent communication."
+      },
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://cratia.vercel.app/#business",
+        "name": "CRATIA Tech & Youth Mentorship",
+        "telephone": "+254794890772",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Mombasa",
+          "addressRegion": "Coast",
+          "addressCountry": "Kenya"
+        },
+        "priceRange": "KES 15,000 - KES 100,000"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo">
+        <span class="brand-name">CRATIA</span>
+        <span class="brand-dot"></span>
+      </a>
+
+      <nav class="nav-links" id="navMenu">
+        <a href="#eduportal" class="nav-link">EduPortal SaaS</a>
+        <a href="#portfolio" class="nav-link">Live Proof</a>
+        <a href="#web-packages" class="nav-link">Web Dev</a>
+        <a href="#coaching" class="nav-link">In-Person Coaching</a>
+        <a href="#calculator" class="nav-link">Pricing Calculator</a>
+        <a href="#contact" class="btn btn-primary nav-cta">Let's Talk</a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-badge">
+          <i data-lucide="map-pin"></i>
+          <span>Based in Mombasa, Kenya • Available for Termly Contracts</span>
+        </div>
+
+        <h1 class="hero-title">
+          Building High-Impact <span class="highlight-blue">Digital Infrastructure</span> & Mentoring the Next Generation.
+        </h1>
+
+        <p class="hero-subtitle">
+          I am <strong>CRATIA</strong>: Full-Stack Developer, Founder of <strong>EduPortal</strong>, 
+          Practical ICT Instructor, Public Speaking Coach, and Youth Basketball Trainer.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#eduportal" class="btn btn-primary">
+            <span>Explore EduPortal SaaS</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+          <a href="#portfolio" class="btn btn-secondary">
+            <span>View Client Work</span>
+            <i data-lucide="external-link"></i>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">KES 45</span>
+            <span class="stat-label">Per Student / Term</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Practical Delivery</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">Mombasa</span>
+            <span class="stat-label">Local Hands-On Presence</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FLAGSHIP SAAS: EDUPORTAL ==================== -->
+    <section class="section eduportal-section" id="eduportal">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="trust-pill">
+            <i data-lucide="shield-check"></i>
+            <span>Flagship School Solution</span>
+          </div>
+          <h2 class="section-title">EduPortal: All-In-One School Management System</h2>
+          <p class="section-description">
+            Say goodbye to disorganized paperwork, manual report card calculation, and lost fee receipts. 
+            Tailored specifically for progressive Kenyan primary and secondary schools.
+          </p>
+        </div>
+
+        <!-- EduPortal Value Proposition Grid -->
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon"><i data-lucide="file-spreadsheet"></i></div>
+            <h3>Automated Report Cards</h3>
+            <p>Generate clean, error-free CBC-compliant termly assessment cards and grading reports in seconds.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon"><i data-lucide="receipt"></i></div>
+            <h3>Fee & Payment Tracking</h3>
+            <p>Instant digital receipts, automated fee balances, and clear revenue summaries for school accountants.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon"><i data-lucide="users"></i></div>
+            <h3>Staff & Student Records</h3>
+            <p>Consolidated digital directory for attendance, disciplinary notes, and parent contact information.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon"><i data-lucide="smartphone"></i></div>
+            <h3>Direct Parent SMS & WhatsApp</h3>
+            <p>Send instant announcements, fee reminders, and school closure alerts directly to parents' phones.</p>
+          </div>
+        </div>
+
+        <!-- Dashboard Preview Placeholder Container -->
+        <div class="preview-mockup-wrapper">
+          <div class="mockup-header">
+            <div class="mockup-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="mockup-bar">eduportal.app/dashboard</div>
+          </div>
+          <div class="mockup-body">
+            
+              
+              
+              <img src="assets/eduportal-dashboard.png" alt="EduPortal Director and Teacher Dashboard" class="mockup-img">
+            </div>
+          </div>
+        </div>
+
+        <!-- Free Trial Banner -->
+        <div class="offer-banner">
+          <div class="offer-badge-pill">Zero Risk Guarantee</div>
+          <h3>KES 45 / Student / Term • KES 0 Setup Deposit</h3>
+          <p>Every school gets a full <strong>14-Day Free Trial</strong> with hands-on staff onboarding before committing a single shilling.</p>
+          <a href="https://wa.me/254794890772?text=Hello%20CRATIA,%20I%20am%20a%20School%20Director.%20I%20would%20like%20to%20activate%20our%2014-Day%20Free%20Trial%20for%20EduPortal." 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="btn btn-emerald">
+            <i data-lucide="message-circle"></i>
+            <span>Claim Your 14-Day Free School Trial</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE CALCULATOR ==================== -->
+    <section class="section calculator-section" id="calculator">
+      <div class="container">
+        
+        <div class="calculator-card">
+          <div class="calculator-header">
+            <h2 class="calculator-title">Estimate Your EduPortal Investment</h2>
+            <p>Adjust the student population below to preview your exact per-term cost.</p>
+          </div>
+
+          <div class="calculator-body">
+            <div class="input-group">
+              <label for="studentCountInput" class="input-label">Total Number of Students Enrolled:</label>
+              <div class="slider-container">
+                <input type="range" id="studentRange" min="50" max="1500" step="10" value="300" class="range-slider">
+                <div class="number-input-wrap">
+                  <input type="number" id="studentCountInput" min="20" max="5000" value="300" class="number-input">
+                  <span class="input-suffix">Students</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="calculation-summary">
+              <div class="summary-box">
+                <span class="summary-label">Rate Per Student</span>
+                <span class="summary-value">KES 45 <small>/ term</small></span>
+              </div>
+              <div class="summary-box active-investment">
+                <span class="summary-label">Estimated Termly Investment</span>
+                <span class="summary-value" id="totalCostDisplay">KES 13,500</span>
+              </div>
+            </div>
+
+            <div class="calculator-cta">
+              <a id="calculatorWhatsappBtn" 
+                 href="https://wa.me/254794890772?text=Hi%20CRATIA,%20we%20have%20300%20students%20and%20want%20to%20start%20our%20EduPortal%2014-Day%20Free%20Trial." 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 class="btn btn-emerald btn-full">
+                <i data-lucide="message-square"></i>
+                <span id="calcBtnText">Claim 14-Day Trial for 300 Students on WhatsApp</span>
+              </a>
+              <p class="calculator-footnote">Includes full data import, staff training & 24/7 Mombasa WhatsApp support.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== LIVE PROOF OF WORK ==================== -->
+    <section class="section portfolio-section" id="portfolio">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="trust-pill">
+            <i data-lucide="check-circle-2"></i>
+            <span>Verified Work</span>
+          </div>
+          <h2 class="section-title">Live Client Showcase</h2>
+          <p class="section-description">Clean code, lightning speed, and modern design delivered for respected academic institutions.</p>
+        </div>
+
+        <div class="showcase-card">
+          <div class="showcase-media">
+            <div class="showcase-image-placeholder">
+              <i data-lucide="globe"></i>
+              <span>Beacon of Light Academy Web Platform</span>
+             <img src="assets/beacon-preview.png" alt="Beacon of Light Academy Website" class="showcase-img">
+            </div>
+          </div>
+
+          <div class="showcase-content">
+            <span class="client-tag">Official School Website</span>
+            <h3 class="client-name">Beacon of Light Academy</h3>
+            <p class="client-description">
+              A comprehensive, mobile-optimized digital presence built to give parents clear admissions guidance, 
+              calendar updates, and school performance credibility.
+            </p>
+            
+            <ul class="client-highlights">
+              <li><i data-lucide="check"></i> 100% Mobile Responsive across all Kenyan phone screens</li>
+              <li><i data-lucide="check"></i> Direct WhatsApp admissions inquiry integration</li>
+              <li><i data-lucide="check"></i> High-speed asset optimization for low-bandwidth networks</li>
+            </ul>
+
+            <div class="showcase-actions">
+              <a href="https://www.beaconoflightacademy.co.ke/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <span>Visit Live Website</span>
+                <i data-lucide="external-link"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== WEB DEVELOPMENT PACKAGES ==================== -->
+    <section class="section packages-section" id="web-packages">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="trust-pill">
+            <i data-lucide="code-2"></i>
+            <span>Web Development</span>
+          </div>
+          <h2 class="section-title">Website Design & Custom Engineering Packages</h2>
+          <p class="section-description">Transparent, accessible investment packages designed for institutions and enterprises in Mombasa.</p>
+        </div>
+
+        <div class="packages-grid">
+          <!-- Tier 1: Basic Landing Page -->
+          <div class="package-card">
+            <div class="package-header">
+              <h3 class="package-tier">Basic Landing Site</h3>
+              <p class="package-sub">Best for small initiatives, events, or simple online profiles.</p>
+              <div class="package-price">
+                <span class="price-currency">KES</span>
+                <span class="price-amount">15,000</span>
+                <span class="price-basis">starting</span>
+              </div>
+            </div>
+
+            <ul class="package-features">
+              <li><i data-lucide="check"></i> 1 High-Converting Landing Page</li>
+              <li><i data-lucide="check"></i> Mobile & Tablet Responsive</li>
+              <li><i data-lucide="check"></i> WhatsApp Click-to-Chat Button</li>
+              <li><i data-lucide="check"></i> Google Maps Mombasa Pin Integration</li>
+              <li><i data-lucide="check"></i> Fast Deployment (3 to 5 Days)</li>
+            </ul>
+
+            <div class="package-footer">
+              <a href="https://wa.me/254794890772?text=Hi%20CRATIA,%20I%20am%20interested%20in%20the%20Basic%20Landing%20Site%20Package%20(KES%2015,000)." 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 class="btn btn-outline btn-full">
+                Order Landing Site
+              </a>
+            </div>
+          </div>
+
+          <!-- Tier 2: Custom School & Business Portal -->
+          <div class="package-card featured-package">
+            <div class="popular-ribbon">Most Requested by Schools</div>
+            <div class="package-header">
+              <h3 class="package-tier">Full School / Business Portal</h3>
+              <p class="package-sub">Comprehensive multi-page digital hub for institutions.</p>
+              <div class="package-price">
+                <span class="price-currency">KES</span>
+                <span class="price-amount">25,000</span>
+                <span class="price-basis">starting</span>
+              </div>
+            </div>
+
+            <ul class="package-features">
+              <li><i data-lucide="check"></i> Up to 6 Complete Custom Pages</li>
+              <li><i data-lucide="check"></i> Admissions & Inquiry Lead Forms</li>
+              <li><i data-lucide="check"></i> Local SEO Configuration for Google Mombasa</li>
+              <li><i data-lucide="check"></i> Staff & Academic Program Highlights</li>
+              <li><i data-lucide="check"></i> Free Domain & Hosting Consultation</li>
+              <li><i data-lucide="check"></i> 30-Day Post-Launch Maintenance</li>
+            </ul>
+
+            <div class="package-footer">
+              <a href="https://wa.me/254794890772?text=Hi%20CRATIA,%20I%20am%20interested%20in%20the%20Full%20School/Business%20Website%20Package%20(KES%2025,000)." 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 class="btn btn-primary btn-full">
+                Commission Custom Site
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== IN-PERSON COACHING & MENTORSHIP ==================== -->
+    <section class="section coaching-section" id="coaching">
+      <div class="container">
+        
+        <div class="section-header">
+          <div class="trust-pill">
+            <i data-lucide="award"></i>
+            <span>Youth Leadership & Skills</span>
+          </div>
+          <h2 class="section-title">In-Person Coaching & Mentorship Programs</h2>
+          <p class="section-description">Practical, high-energy termly training modules conducted on-campus across schools in Mombasa.</p>
+        </div>
+
+        <div class="coaching-grid">
+          
+          <!-- Program 1: Practical ICT & Coding -->
+          <div class="coaching-card">
+            <div class="coaching-icon"><i data-lucide="terminal"></i></div>
+            <h3 class="coaching-title">Practical ICT & Coding for Kids</h3>
+            <p class="coaching-text">
+              Transforming students from passive screen consumers into active software builders. 
+              Hands-on instruction progressing from ScratchJr logic up to real HTML, CSS, and modern web creation.
+            </p>
+            <ul class="coaching-points">
+              <li><i data-lucide="check"></i> Computational thinking & logic games</li>
+              <li><i data-lucide="check"></i> Hands-on typing and computer literacy</li>
+              <li><i data-lucide="check"></i> Building real mini-websites from scratch</li>
+            </ul>
+            <a href="https://wa.me/254794890772?text=Hi%20CRATIA,%20I%20would%20like%20to%20request%20a%20Termly%20Quote%20for%20your%20Practical%20ICT%20and%20Coding%20Classes." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn btn-outline btn-full">
+              Request Termly Quote
+            </a>
+          </div>
+
+          <!-- Program 2: Public Speaking & Leadership -->
+          <div class="coaching-card">
+            <div class="coaching-icon"><i data-lucide="mic"></i></div>
+            <h3 class="coaching-title">Public Speaking & Youth Leadership</h3>
+            <p class="coaching-text">
+              Instilling stage presence, persuasive voice projection, and self-confidence. 
+              Ideal for student council prefects, debate teams, and Kenya National Drama Festival participants.
+            </p>
+            <ul class="coaching-points">
+              <li><i data-lucide="check"></i> Overcoming stage fright & anxiety</li>
+              <li><i data-lucide="check"></i> Structured debate & articulate argumentation</li>
+              <li><i data-lucide="check"></i> Executive body language & vocal projection</li>
+            </ul>
+            <a href="https://wa.me/254794890772?text=Hi%20CRATIA,%20I%20would%20like%20to%20request%20a%20Termly%20Quote%20for%20Public%20Speaking%20and%20Leadership%20Coaching." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn btn-outline btn-full">
+              Request Termly Quote
+            </a>
+          </div>
+
+          <!-- Program 3: Youth Basketball Coaching -->
+          <div class="coaching-card">
+            <div class="coaching-icon"><i data-lucide="trophy"></i></div>
+            <h3 class="coaching-title">Youth Basketball Coaching</h3>
+            <p class="coaching-text">
+              Developing fundamental ball-handling, footwork, defensive discipline, and court awareness 
+              while instilling resilience, fitness, and team camaraderie.
+            </p>
+            <ul class="coaching-points">
+              <li><i data-lucide="check"></i> Fundamental ball handling & shooting mechanics</li>
+              <li><i data-lucide="check"></i> Team defense & tactical communication</li>
+              <li><i data-lucide="check"></i> Mental toughness & sportsmanship</li>
+            </ul>
+            <a href="https://wa.me/254794890772?text=Hi%20CRATIA,%20I%20would%20like%20to%20request%20a%20Termly%20Quote%20for%20Youth%20Basketball%20Coaching." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn btn-outline btn-full">
+              Request Termly Quote
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== DIRECT CONTACT SECTION ==================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-container">
+        
+        <div class="contact-info">
+          <div class="trust-pill">
+            <i data-lucide="send"></i>
+            <span>Get In Touch</span>
+          </div>
+          <h2 class="section-title">Ready to Transform Your School or Skills?</h2>
+          <p class="section-description">
+            Whether you want a personalized 14-day EduPortal trial for your school, 
+            a quote for coaching, or a modern institution website, I respond directly within a few hours.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <i data-lucide="map-pin"></i>
+              <div>
+                <strong>Location</strong>
+                <span>Mombasa, Kenya (Available across Coast Region)</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <i data-lucide="phone"></i>
+              <div>
+                <strong>Phone & WhatsApp</strong>
+                <span>+254794890772</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <i data-lucide="mail"></i>
+              <div>
+                <strong>Email</strong>
+                <span>cratia2006@gmail.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-action-card">
+          <h3>Direct WhatsApp Inquiries</h3>
+          <p>Choose an option below to start an instant WhatsApp conversation with pre-filled details:</p>
+          
+          <div class="quick-links-stack">
+            <a href="https://wa.me/254794890772?text=Hello%20CRATIA,%20I%20want%20to%20schedule%20an%20EduPortal%20demo%20for%20my%20school." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="quick-contact-btn">
+              <i data-lucide="school"></i>
+              <span>Book EduPortal Demo</span>
+            </a>
+
+            <a href="https://wa.me/254794890772?text=Hello%20CRATIA,%20I%20need%20a%20custom%20website%20built%20for%20my%20institution." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="quick-contact-btn">
+              <i data-lucide="laptop"></i>
+              <span>Request Custom Website</span>
+            </a>
+
+            <a href="https://wa.me/254794890772?text=Hello%20CRATIA,%20I%20am%20inquiring%20about%20termly%20in-person%20coaching%20programs." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="quick-contact-btn">
+              <i data-lucide="users"></i>
+              <span>Inquire About Youth Coaching</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
+  <a href="https://wa.me/254794890772?text=Hi%20CRATIA,%20I'm%20visiting%20your%20portfolio%20and%20would%20like%20to%20connect." 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     class="floating-whatsapp" 
+     aria-label="Chat directly on WhatsApp with CRATIA">
+    <i data-lucide="message-circle"></i>
+    <span class="whatsapp-tooltip">Chat with CRATIA</span>
+  </a>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="brand-name">CRATIA</span>
+        <p class="footer-tagline">Empowering Schools & Mentoring Youth in Mombasa, Kenya.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#eduportal">EduPortal</a>
+        <a href="#portfolio">Beacon of Light</a>
+        <a href="#web-packages">Web Packages</a>
+        <a href="#coaching">Mentorship</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> CRATIA. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lucide Icon Renderer Initialization -->
+  <script>
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+  </script>
+
+  <!-- External Script Link (To be filled in Step 3) -->
+  <script src="script.js"></script>
+</body>
+</html>
