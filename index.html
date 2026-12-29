@@ -111,8 +111,32 @@
 
   <main>
     <!-- ==================== HERO SECTION ==================== -->
-    <section class="hero-section" id="hero">
-      <div class="container hero-container">
+<section class="hero-section" id="hero">
+  <div class="container hero-container">
+
+    <!-- ADD THIS PROFILE BLOCK HERE -->
+    <div class="hero-profile-wrapper">
+      <div class="hero-avatar-container">
+        <!-- If your image is not ready yet, this placeholder works until you add cratia-profile.jpg -->
+        <img src="assets/cratia-profile.jpg" alt="CRATIA - Web Developer & Youth Coach" class="hero-avatar" onerror="this.src='https://ui-avatars.com/api/?name=CRATIA&background=2563eb&color=fff&size=128'">
+        <span class="avatar-status-badge" title="Active & Available in Mombasa"></span>
+      </div>
+      <div class="hero-profile-meta">
+        <span class="profile-name">CRATIA</span>
+        <span class="profile-role">Lead Developer & Coach</span>
+      </div>
+    </div>
+
+    <!-- Existing Hero Badge -->
+    <div class="hero-badge">
+      <i data-lucide="map-pin"></i>
+      <span>Based in Mombasa, Kenya • Available for Termly Contracts</span>
+    </div>
+
+    <h1 class="hero-title">
+      Building High-Impact <span class="highlight-blue">Digital Infrastructure</span> & Mentoring the Next Generation.
+    </h1>
+    ...
         <div class="hero-badge">
           <i data-lucide="map-pin"></i>
           <span>Based in Mombasa, Kenya • Available for Termly Contracts</span>
@@ -219,21 +243,33 @@
           </div>
         </div>
 
-        <!-- Free Trial Banner -->
+       <!-- Free Trial & Live App Banner -->
         <div class="offer-banner">
           <div class="offer-badge-pill">Zero Risk Guarantee</div>
-          <h3>KES 45 / Student / Term • KES 0 Setup Deposit</h3>
-          <p>Every school gets a full <strong>14-Day Free Trial</strong> with hands-on staff onboarding before committing a single shilling.</p>
-          <a href="https://wa.me/254794890772?text=Hello%20CRATIA,%20I%20am%20a%20School%20Director.%20I%20would%20like%20to%20activate%20our%2014-Day%20Free%20Trial%20for%20EduPortal." 
-             target="_blank" 
-             rel="noopener noreferrer" 
-             class="btn btn-emerald">
-            <i data-lucide="message-circle"></i>
-            <span>Claim Your 14-Day Free School Trial</span>
-          </a>
-        </div>
+          <h3>KES 45 / Student / Term • KES 1500 One Time Setup & Data Onboarding</h3>
+          <p>Test the platform live right now, or claim a full <strong>14-Day Free Trial</strong> with hands-on staff onboarding for your institution.</p>
+          
+          <!-- DUAL CTA BUTTONS -->
+          <div class="offer-actions-group">
+            <!-- 1. DIRECT LINK TO YOUR LIVE EDUPORTAL APP -->
+            <a href="https://cbc-school-portal.vercel.app/" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn btn-primary btn-large">
+              <span>Launch EduPortal & Sign Up</span>
+              <i data-lucide="external-link"></i>
+            </a>
 
-      </div>
+            <!-- 2. WHATSAPP GUIDED ONBOARDING -->
+            <a href="https://wa.me/254700000000?text=Hello%20CRATIA,%20I%20checked%20out%20the%20live%20EduPortal%20app%20and%20would%20like%20to%20activate%20our%2014-Day%20Free%20School%20Trial." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn btn-emerald btn-large">
+              <i data-lucide="message-circle"></i>
+              <span>Book Guided Setup on WhatsApp</span>
+            </a>
+          </div>
+        </div>
     </section>
 
     <!-- ==================== INTERACTIVE CALCULATOR ==================== -->

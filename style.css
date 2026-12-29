@@ -297,6 +297,76 @@ img {
   position: relative;
   border-bottom: 1px solid var(--border-dark);
 }
+/* ==========================================================================
+   HERO PROFILE AVATAR STYLES
+   ========================================================================== */
+.hero-profile-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(19, 30, 53, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.5rem 1.25rem 0.5rem 0.6rem;
+  border-radius: 9999px;
+  margin-bottom: 1.5rem;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.3);
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.hero-profile-wrapper:hover {
+  transform: translateY(-2px);
+  border-color: rgba(37, 99, 235, 0.4);
+}
+
+.hero-avatar-container {
+  position: relative;
+  width: 52px;
+  height: 52px;
+}
+
+.hero-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--primary-blue);
+  box-shadow: 0 0 12px rgba(37, 99, 235, 0.4);
+}
+
+/* Emerald green pulsing dot showing you are available for work */
+.avatar-status-badge {
+  position: absolute;
+  bottom: 1px;
+  right: 1px;
+  width: 12px;
+  height: 12px;
+  background-color: var(--accent-emerald);
+  border: 2px solid var(--bg-dark);
+  border-radius: 50%;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.8);
+}
+
+.hero-profile-meta {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.profile-name {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #FFFFFF;
+  line-height: 1.2;
+}
+
+.profile-role {
+  font-size: 0.775rem;
+  color: #94A3B8;
+  font-weight: 500;
+}
+
 
 .hero-container {
   max-width: 860px;
